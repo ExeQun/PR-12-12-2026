@@ -1,0 +1,49 @@
+:root {
+  --bg: #f9f9f6;
+  --text: #1a1a1a;
+  --accent: #2b6cb0;
+  --border: #e2e8f0;
+  --font-main: 'Inter', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px; /* Не слишком круглые */
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  background: white;
+  transition: background 0.2s;
+}
+button:hover { background: #f0f0f0; }
+button.primary { background: var(--accent); color: white; border-color: var(--accent); }
+button.primary:hover { background: #235a94; }
+
+input, select {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: inherit;
+  width: 100%;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05); /* Легкая тень, не на всём */
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); }
+th { font-weight: 600; color: #555; }
